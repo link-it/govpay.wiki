@@ -1,5 +1,3 @@
-[[images/govpay-logo-tagline-640.png]]
-
 1. <a href="#what">Cosa è GovPay?</a>
 1. <a href="#purpose">A cosa serve GovPay?</a>
 1. <a href="#problem">Quali problemi risolve?</a>
