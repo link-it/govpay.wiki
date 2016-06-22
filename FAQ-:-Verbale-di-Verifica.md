@@ -7,7 +7,7 @@ Il verbale deve essere prodotto in tre versioni:
 * Verifica in ambiente di collaudo con PSP di Controparte
 * Verifica in ambiente di pre-esercizio
 
-In questa FAQ vengono dati suggerimenti su come eseguire i test e raccogliere le evidenze richieste utilizzando un'infrastruttura di pagamento realizzata con gli applicativi della suite [Gov4J](http://www.gov4j.it), in particolare GovPay e [OpenSPCoop](http://www.openspcoop.org).
+In questa FAQ vengono dati suggerimenti su come eseguire i test e raccogliere le evidenze richieste utilizzando un'infrastruttura di pagamento realizzata con gli applicativi della suite [Gov4J](http://www.gov4j.it), in particolare [GovPay](https://github.com/link-it/GovPay) e [OpenSPCoop](http://www.openspcoop.org).
 
 * **PE-1: Verifica del software SGPdD tra Partner tecnologico e NodoSPC**
  * [PE-1.1](./PE-1.1:-Verifica-Autenticazione-e-cifratura): Verifica Autenticazione e cifratura
