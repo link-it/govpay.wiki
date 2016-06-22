@@ -10,7 +10,7 @@ Il verbale deve essere prodotto in tre versioni:
 In questa FAQ vengono dati suggerimenti su come eseguire i test e raccogliere le evidenze richieste utilizzando un'infrastruttura di pagamento realizzata con gli applicativi della suite [Gov4J](http://www.gov4j.it), in particolare GovPay e [OpenSPCoop](http://www.openspcoop.org).
 
 * **PE-1: Verifica del software SGPdD tra Partner tecnologico e NodoSPC**
- * [PE-1.1](./PE-1.1:-Verifica-Autenticazione-e-cifratura.md): Verifica Autenticazione e cifratura
+ * [PE-1.1](./PE-1.1:-Verifica-Autenticazione-e-cifratura): Verifica Autenticazione e cifratura
  * [[PE-1.2]]: Verifica corretto trattamento dei messaggi SOAP previsti dal protocollo applicativo
  * [[PE-1.3]]: Verifica della tracciabilità
 * **PE-2: Verifica della coppia di "End-Point" di oggetti GTS tra Partner tecnologico e NodoSPC**
