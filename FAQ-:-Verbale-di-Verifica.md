@@ -7,4 +7,4 @@ Il verbale deve essere prodotto in tre versioni:
 * Verifica in ambiente di collaudo con PSP di Controparte
 * Verifica in ambiente di pre-esercizio
 
-In questa FAQ vengono dati suggerimenti su come eseguire i test e raccogliere le evidenze richieste utilizzando la suite [Gov4J](www.gov4j.it), in particolare GovPay e [OpenSPCoop](www.openspcoop.org).
+In questa FAQ vengono dati suggerimenti su come eseguire i test e raccogliere le evidenze richieste utilizzando un'infrastruttura di pagamento realizzata con gli applicativi della suite [Gov4J](www.gov4j.it), in particolare GovPay e [OpenSPCoop](www.openspcoop.org).
