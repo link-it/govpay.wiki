@@ -1,17 +1,3 @@
-# <a href="#bp">Linee guida di integrazione</a>
-# <a href="#faq">FAQ?</a>
+<a href="bp">Linee guida di integrazione</a>: best pratices per una corretta integrazione con i servizi di intermediazione GovPay
+<a href="faq">FAQ?</a>: domande frequenti
 
-<a name="what" />
-## Cosa è GovPay? 
-
-TODO
-
-<a name="purpose" />
-## A cosa serve GovPay?
-
-TODO
-
-<a name="principles" />
-## Come si integra? 
-
-TODO
