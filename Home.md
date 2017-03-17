@@ -1,3 +1,3 @@
-<a href="bp">Linee guida di integrazione</a>: best pratices per una corretta integrazione con i servizi di intermediazione GovPay
-<a href="faq">FAQ?</a>: domande frequenti
+1. <a href="bp">Linee guida</a>: best pratices di integrazione ai servizi di intermediazione GovPay.
+2. <a href="faq">FAQ</a>: domande frequenti
 
