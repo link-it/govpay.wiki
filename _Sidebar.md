@@ -1,4 +1,4 @@
 * [[Home]]
 * [[Linee guida]]
-* * [[Gestione degli Errori]]
+  * [[Gestione degli Errori]]
 * [[FAQ]]
