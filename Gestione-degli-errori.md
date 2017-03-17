@@ -16,14 +16,14 @@ Ci sono alcuni errori che pero' non sono di competenza dell'EC e gli applicativi
 
 ## Sessione WISP scaduta
 
-Mittente: NodoDeiPagamentiSPC
+Mittente: NodoDeiPagamentiSPC<br/>
 Codice Esito: PPT_WISP_SESSIONE_SCADUTA
 
 La sessione WISP di scelta PSP e' scaduta. Il Portale di Pagamento dell'EC deve gestire l'errore invitando il cittadino ad eseguire una nuova scelta sul WISP.
 
 ## Errore del Canale di Pagamento
 
-Mittente: PSP
+Mittente: PSP<br/>
 Codice Esito: PPT_CANALE_ERRORE
 
 L'errore indica un rifiuto della RPT da parte del PSP. Informazioni maggiori sono presenti nel dettaglio, ad esempio:
