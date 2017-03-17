@@ -1,6 +1,5 @@
-1. <a href="#what">Cosa è GovPay?</a>
-1. <a href="#purpose">A cosa serve GovPay?</a>
-1. <a href="#principles">Come si integra?</a>
+# <a href="#bp">Linee guida di integrazione</a>
+# <a href="#faq">FAQ?</a>
 
 <a name="what" />
 ## Cosa è GovPay? 
