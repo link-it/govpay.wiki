@@ -2,13 +2,13 @@
 
 Tutte le chiamate ai servizi di integrazione hanno una comune struttura di base nei messaggi di risposta che contiene questi elementi:
 
-* Codice Operazione: identificativo dell'operazione su GovPay. Utile per un'eventuale operazione diagnostica
+* Codice Operazione: identificativo dell'operazione.
 * Mittente: indica il componente dell'architettura che ha emesso l'errore. 
 * Codice Esito: codifica dell'esito dell'operazione
 * Descrizione Esito: testo descrittivo dell'esito dell'operazione
 * Dettaglio Esito: eventuale ulteriore dettaglio di chiarimento dell'esito.
 
-Se il `Codice Esito` e' diverso da OK, la richiesta non si e' completata correttamente. In questi casi, se il mittente non e' GovPay, i campi codice, descrizione e dettaglio esito sono valorizzati con i corrispondenti campi del `FaultBean` ricevuto dal Nodo dei Pagamenti. Per dettagli in merito si rimanda alla specifica [SANP](http://www.agid.gov.it/sites/default/files/linee_guida/appendice_3_allegato_b_6_0.zip)
+Se il `Codice Esito` e' diverso da `OK`, la richiesta non si e' completata correttamente. In questi casi, se il mittente non e' GovPay, i campi codice, descrizione e dettaglio esito sono valorizzati con i corrispondenti campi del `FaultBean` ricevuto da GovPay. Per dettagli in merito si rimanda alla specifica [SANP](http://www.agid.gov.it/sites/default/files/linee_guida/appendice_3_allegato_b_6_0.zip)
 
 Quasi tutti gli errori richiedono un'analisi a cura dell'EC per individuare se si e' in presenza di un errore di integrazione, di errata configurazione del proprio ambiente o di un'errore del Nodo dei Pagamenti. In questi casi al cittadino non si puo' far altro che presentare una generica pagina di errore interno.
 
